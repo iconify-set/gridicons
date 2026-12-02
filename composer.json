@@ -1,0 +1,25 @@
+{
+    "name": "iconify-set/gridicons",
+    "description": "Gridicons from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data.",
+    "type": "iconify-set",
+    "keywords": [
+        "iconify",
+        "icons",
+        "enum",
+        "gridicons"
+    ],
+    "homepage": "https://github.com/abetwothree/iconify-sets",
+    "license": "GPL-2.0-only",
+    "support": {
+        "issues": "https://github.com/abetwothree/iconify-sets/issues",
+        "source": "https://github.com/iconify-set/gridicons"
+    },
+    "require": {
+        "php": "^8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "IconifySet\\": "src/"
+        }
+    }
+}
